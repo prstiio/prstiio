@@ -15,7 +15,7 @@ I co-founded NILO, an early-stage software house in Indonesia. I turn business p
 
 ## My 18 projects at NILO
 
-My role is Lead Project Manager: I define the problem, scope, requirements, and plan. None has a paying customer yet. Click a name to read its PRD and SRS (Indonesian), or see [full status and to-do lists](https://github.com/prstiio/lead-project-manager-portfolio/blob/main/01-project-status/README.md).
+My role is Lead Project Manager: I define the problem, scope, requirements, and plan. None has a paying customer yet. Click a name to read its PRD and SRS, or see [full status and to-do lists](https://github.com/prstiio/lead-project-manager-portfolio/blob/main/01-project-status/README.md).
 
 | No | Project | What it is | Status |
 | --- | --- | --- | --- |

@@ -19,24 +19,24 @@ Peran saya Lead Project Manager: menentukan masalah, lingkup, kebutuhan, dan ren
 
 | No | Project | Apa ini | Status |
 | --- | --- | --- | --- |
-| 1 | [NILOTrace EUDR](https://github.com/prstiio/lead-project-manager-portfolio/blob/main/02-prd-srs/01-nilotrace-eudr.md) | Membantu eksportir membuktikan asal lahan untuk aturan deforestasi Uni Eropa | Formulir survei dan mockup siap |
-| 2 | [NILO Field Services](https://github.com/prstiio/lead-project-manager-portfolio/blob/main/02-prd-srs/02-nilo-field-services.md) | Jasa pemetaan lahan dengan surveyor | Mockup |
-| 3 | [NILO Monitor](https://github.com/prstiio/lead-project-manager-portfolio/blob/main/02-prd-srs/03-nilo-monitor.md) | Memantau kebun dari peringatan deforestasi | Mockup |
-| 4 | [AI Life Assistant Orchestra](https://github.com/prstiio/lead-project-manager-portfolio/blob/main/02-prd-srs/04-ai-life-assistant-orchestra.md) | Asisten rencana, kebiasaan, dan evaluasi diri | Prototipe web |
-| 5 | [Orchestrator AI-Native](https://github.com/prstiio/lead-project-manager-portfolio/blob/main/02-prd-srs/05-orchestrator-ai-native.md) | Agen AI membantu kerja kantor dengan persetujuan manusia | Kebutuhan siap |
-| 6 | [Solo Orchestra](https://github.com/prstiio/lead-project-manager-portfolio/blob/main/02-prd-srs/06-solo-orchestra.md) | Paket kerja AI untuk pendiri tunggal | Desain halaman jual |
-| 7 | [LoopSampah](https://github.com/prstiio/lead-project-manager-portfolio/blob/main/02-prd-srs/07-loopsampah.md) | Bank sampah digital | Kebutuhan siap |
-| 8 | [FitTap (ERP gym)](https://github.com/prstiio/lead-project-manager-portfolio/blob/main/02-prd-srs/08-fittap-erp-gym.md) | Keanggotaan gym dan check-in kartu | Demo web |
-| 9 | [Olagon AI Gateway](https://github.com/prstiio/lead-project-manager-portfolio/blob/main/02-prd-srs/09-olagon-ai-gateway.md) | Satu kunci API untuk beberapa model AI | Ditahan |
-| 10 | [Distributor e-Meterai](https://github.com/prstiio/lead-project-manager-portfolio/blob/main/02-prd-srs/10-distributor-e-meterai.md) | Meterai elektronik untuk dokumen digital | Ditahan |
-| 11 | [Platform NILO Web2/Web3 (termasuk HERO)](https://github.com/prstiio/lead-project-manager-portfolio/blob/main/02-prd-srs/11-nilo-web2-web3.md) | Situs perusahaan dengan fitur Web3 | Sedang dikerjakan |
-| 12 | [Kelola Homestay](https://github.com/prstiio/lead-project-manager-portfolio/blob/main/02-prd-srs/12-kelola-homestay.md) | Reservasi, kamar, dan keuangan homestay | Aplikasi berjalan dengan data contoh |
-| 13 | [Quant Trading](https://github.com/prstiio/lead-project-manager-portfolio/blob/main/02-prd-srs/13-quant-trading.md) | Belajar trading berbasis aturan | Tahap belajar |
-| 14 | [Prop Firm](https://github.com/prstiio/lead-project-manager-portfolio/blob/main/02-prd-srs/14-prop-firm.md) | Kajian usaha pendanaan trader | Ditahan |
-| 15 | [Mesin Penjualan Produk Digital](https://github.com/prstiio/lead-project-manager-portfolio/blob/main/02-prd-srs/15-mesin-penjualan-produk-digital.md) | Alur jualan dari konten sampai pembayaran | Sedang dikerjakan |
-| 16 | [SaaS GEO](https://github.com/prstiio/lead-project-manager-portfolio/blob/main/02-prd-srs/16-saas-geo.md) | Memeriksa apakah asisten AI menyebut sebuah merek | Kebutuhan siap |
-| 17 | [Payment Web3 B2B](https://github.com/prstiio/lead-project-manager-portfolio/blob/main/02-prd-srs/17-payment-web3-b2b.md) | Pembayaran antarbisnis dengan stablecoin | Ditahan |
-| 18 | [NILO Agri Suite (FarmCloud, FarmRetail, Trade, Pay)](https://github.com/prstiio/lead-project-manager-portfolio/blob/main/02-prd-srs/18-nilo-agri-suite.md) | Alat catatan tani, toko, jual beli, dan pembayaran | Draf awal |
+| 1 | [NILOTrace EUDR](https://github.com/prstiio/lead-project-manager-portfolio/blob/main/02-prd-srs/01-nilotrace-eudr.id.md) | Membantu eksportir membuktikan asal lahan untuk aturan deforestasi Uni Eropa | Formulir survei dan mockup siap |
+| 2 | [NILO Field Services](https://github.com/prstiio/lead-project-manager-portfolio/blob/main/02-prd-srs/02-nilo-field-services.id.md) | Jasa pemetaan lahan dengan surveyor | Mockup |
+| 3 | [NILO Monitor](https://github.com/prstiio/lead-project-manager-portfolio/blob/main/02-prd-srs/03-nilo-monitor.id.md) | Memantau kebun dari peringatan deforestasi | Mockup |
+| 4 | [AI Life Assistant Orchestra](https://github.com/prstiio/lead-project-manager-portfolio/blob/main/02-prd-srs/04-ai-life-assistant-orchestra.id.md) | Asisten rencana, kebiasaan, dan evaluasi diri | Prototipe web |
+| 5 | [Orchestrator AI-Native](https://github.com/prstiio/lead-project-manager-portfolio/blob/main/02-prd-srs/05-orchestrator-ai-native.id.md) | Agen AI membantu kerja kantor dengan persetujuan manusia | Kebutuhan siap |
+| 6 | [Solo Orchestra](https://github.com/prstiio/lead-project-manager-portfolio/blob/main/02-prd-srs/06-solo-orchestra.id.md) | Paket kerja AI untuk pendiri tunggal | Desain halaman jual |
+| 7 | [LoopSampah](https://github.com/prstiio/lead-project-manager-portfolio/blob/main/02-prd-srs/07-loopsampah.id.md) | Bank sampah digital | Kebutuhan siap |
+| 8 | [FitTap (ERP gym)](https://github.com/prstiio/lead-project-manager-portfolio/blob/main/02-prd-srs/08-fittap-erp-gym.id.md) | Keanggotaan gym dan check-in kartu | Demo web |
+| 9 | [Olagon AI Gateway](https://github.com/prstiio/lead-project-manager-portfolio/blob/main/02-prd-srs/09-olagon-ai-gateway.id.md) | Satu kunci API untuk beberapa model AI | Ditahan |
+| 10 | [Distributor e-Meterai](https://github.com/prstiio/lead-project-manager-portfolio/blob/main/02-prd-srs/10-distributor-e-meterai.id.md) | Meterai elektronik untuk dokumen digital | Ditahan |
+| 11 | [Platform NILO Web2/Web3 (termasuk HERO)](https://github.com/prstiio/lead-project-manager-portfolio/blob/main/02-prd-srs/11-nilo-web2-web3.id.md) | Situs perusahaan dengan fitur Web3 | Sedang dikerjakan |
+| 12 | [Kelola Homestay](https://github.com/prstiio/lead-project-manager-portfolio/blob/main/02-prd-srs/12-kelola-homestay.id.md) | Reservasi, kamar, dan keuangan homestay | Aplikasi berjalan dengan data contoh |
+| 13 | [Quant Trading](https://github.com/prstiio/lead-project-manager-portfolio/blob/main/02-prd-srs/13-quant-trading.id.md) | Belajar trading berbasis aturan | Tahap belajar |
+| 14 | [Prop Firm](https://github.com/prstiio/lead-project-manager-portfolio/blob/main/02-prd-srs/14-prop-firm.id.md) | Kajian usaha pendanaan trader | Ditahan |
+| 15 | [Mesin Penjualan Produk Digital](https://github.com/prstiio/lead-project-manager-portfolio/blob/main/02-prd-srs/15-mesin-penjualan-produk-digital.id.md) | Alur jualan dari konten sampai pembayaran | Sedang dikerjakan |
+| 16 | [SaaS GEO](https://github.com/prstiio/lead-project-manager-portfolio/blob/main/02-prd-srs/16-saas-geo.id.md) | Memeriksa apakah asisten AI menyebut sebuah merek | Kebutuhan siap |
+| 17 | [Payment Web3 B2B](https://github.com/prstiio/lead-project-manager-portfolio/blob/main/02-prd-srs/17-payment-web3-b2b.id.md) | Pembayaran antarbisnis dengan stablecoin | Ditahan |
+| 18 | [NILO Agri Suite (FarmCloud, FarmRetail, Trade, Pay)](https://github.com/prstiio/lead-project-manager-portfolio/blob/main/02-prd-srs/18-nilo-agri-suite.id.md) | Alat catatan tani, toko, jual beli, dan pembayaran | Draf awal |
 
 ## Repositori saya
 
