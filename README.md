@@ -1,4 +1,4 @@
-# Hi, I'm Prasetio Hadi Kuncoro (Tio)
+# Hi, I'm Prasetio Hadi (Tio)
 
 **Lead Project Manager · Business and System Analyst · Software QA**
 
@@ -10,8 +10,8 @@ I co-founded NILO, an early-stage software house in Indonesia. I turn business p
 
 ### [Open My Curriculum Vitae](https://github.com/prstiio/My-Curriculum-Vitae)
 
-- English: [read](https://github.com/prstiio/My-Curriculum-Vitae/blob/main/README.md) · [PDF](https://github.com/prstiio/My-Curriculum-Vitae/blob/main/cv/CV_Prasetio_Hadi_Kuncoro_English.pdf)
-- Bahasa Indonesia: [read](https://github.com/prstiio/My-Curriculum-Vitae/blob/main/README.id.md) · [PDF](https://github.com/prstiio/My-Curriculum-Vitae/blob/main/cv/CV_Prasetio_Hadi_Kuncoro_Indonesia.pdf)
+- English: [read](https://github.com/prstiio/My-Curriculum-Vitae/blob/main/README.md) · [PDF](https://github.com/prstiio/My-Curriculum-Vitae/blob/main/cv/CV_Prasetio_Hadi_English.pdf)
+- Bahasa Indonesia: [read](https://github.com/prstiio/My-Curriculum-Vitae/blob/main/README.id.md) · [PDF](https://github.com/prstiio/My-Curriculum-Vitae/blob/main/cv/CV_Prasetio_Hadi_Indonesia.pdf)
 
 ## My 18 projects at NILO
 
